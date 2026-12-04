@@ -1,0 +1,25 @@
+﻿# Archivos de Java y Spring Boot
+**/target/
+*.class
+
+# Angular
+**/node_modules/
+**/.angular/
+**/dist/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración de IDE
+**/.idea/
+**/.vscode/
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
+
+# Archivos de configuración privada
+.env
+.env.*
+!.env.example
